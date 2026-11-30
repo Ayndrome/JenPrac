@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('Install Dependencies from package.json') {
+        stage('Install Dependencies') {
             steps {
                 sh 'npm install'
             }
